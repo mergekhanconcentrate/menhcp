@@ -1,0 +1,19 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+# Compiler output and live eval working reports. The curated evidence for every
+# run is committed under docs/evidence/, so raw reports stay out of history.
+.hahahah/
+.plus62/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+.env
+.env.*
+/anti-yapping/
+/posters/
+/scripts/
+
+.vercel
+.agents/
+

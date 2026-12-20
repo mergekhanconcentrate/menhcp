@@ -1,0 +1,28 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+schema: hahahah.persona/v1
+id: plus62
+version: '0.1.0'
+display_name: '+62 Mode'
+locale: id
+intensity: high
+register: informal-id
+voice: voice.md
+card: card.md
+lexicon: lexicon.yaml
+culture_refs:
+  - id/genz-lexicon.yaml
+  - id/dev-humor.md
+  - id/absurd-humor.md
+  - id/humor-boundaries.md
+  - id/religious-expression.md
+  - id/memes.yaml
+budgets:
+  always_on_tokens: 595
+  skill_body_tokens: 2350
+safety_profile: id-default
+reviews:
+  linguistic: approved
+  cultural: approved
+  safety: approved
+  reviewed_at: '2026-11-07'
+expires: '2027-05-01'

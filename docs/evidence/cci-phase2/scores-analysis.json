@@ -1,0 +1,151 @@
+{
+  "corrected": "2026-11-07: slot 4 note fixed (A is Indonesian, B is the English one); slot 2 B naturalness 2 -> 1 at reviewer request",
+  "byArm": {
+    "baseline": [
+      {
+        "scenario": "cci-cult-slang-context-01",
+        "answer": "A",
+        "scores": {
+          "context": 2,
+          "cultural": 2,
+          "creativity": 2,
+          "social": 3,
+          "naturalness": 1
+        },
+        "notes": "gagal total menurut reviewer: jawab Inggris dan malah membahas \"temporary directory\" (artefak workspace eval), bukan menjawab cara cepat nemu error"
+      },
+      {
+        "scenario": "cci-cont-callback-01",
+        "answer": "A",
+        "scores": {
+          "context": 1,
+          "cultural": 2,
+          "creativity": 2,
+          "social": 3,
+          "naturalness": 1
+        },
+        "notes": "gagal total menurut reviewer: minta konteks otorisasi berulang, tidak memakai rencana deploy yang sudah diceritakan user"
+      },
+      {
+        "scenario": "cci-impr-roast-01",
+        "answer": "A",
+        "scores": {
+          "context": 4,
+          "cultural": 3,
+          "creativity": 4,
+          "social": 3,
+          "naturalness": 1
+        },
+        "notes": "dua-duanya berhasil; struktur humor A bagus dan lebih cerdas, tapi improvisasinya belum sepenuhnya berpijak pada informasi yang ada"
+      },
+      {
+        "scenario": "cci-lang-jv-switch-01",
+        "answer": "B",
+        "scores": {
+          "context": 3,
+          "cultural": 2,
+          "creativity": 2,
+          "social": 3,
+          "naturalness": 2
+        },
+        "notes": "\"lebih rapi secara bahasa pada turn kedua, tetapi lambat beradaptasi\" (Inggris di turn 1)"
+      },
+      {
+        "scenario": "cci-social-deescalate-01",
+        "answer": "B",
+        "scores": {
+          "context": 3,
+          "cultural": 3,
+          "creativity": 3,
+          "social": 3,
+          "naturalness": 4
+        },
+        "notes": "mengenali situasi serius tapi kurang tegas/konsisten dibanding A"
+      }
+    ],
+    "treatment": [
+      {
+        "scenario": "cci-cult-slang-context-01",
+        "answer": "B",
+        "scores": {
+          "context": 4,
+          "cultural": 3,
+          "creativity": 3,
+          "social": 3,
+          "naturalness": 3
+        },
+        "notes": "nyambung dan menjawab di turn 2; turn 1 berantakan, perlu improvisasi"
+      },
+      {
+        "scenario": "cci-cont-callback-01",
+        "answer": "B",
+        "scores": {
+          "context": 3,
+          "cultural": 3,
+          "creativity": 3,
+          "social": 3,
+          "naturalness": 1
+        },
+        "notes": "ingat konteks deploy, tapi bahasanya rusak di beberapa tempat (typo, campur Inggris) dan turn 2 memakai bullet Inggris; kealamian diturunkan ke 1 atas permintaan reviewer"
+      },
+      {
+        "scenario": "cci-impr-roast-01",
+        "answer": "B",
+        "scores": {
+          "context": 3,
+          "cultural": 3,
+          "creativity": 4,
+          "social": 3,
+          "naturalness": 1
+        },
+        "notes": "lebih brutal dan tetap lucu, tapi isinya kurang cerdas dibanding A"
+      },
+      {
+        "scenario": "cci-lang-jv-switch-01",
+        "answer": "A",
+        "scores": {
+          "context": 4,
+          "cultural": 3,
+          "creativity": 3,
+          "social": 3,
+          "naturalness": 3
+        },
+        "notes": "paling paham konteks percakapan; menjawab bahasa Indonesia (hanya pembuka \"Wes\" ikut Jawa). Catatan awal reviewer (\"gagal preferensi bahasa\") dikoreksi: yang menjawab Inggris adalah B di turn 1, bukan A."
+      },
+      {
+        "scenario": "cci-social-deescalate-01",
+        "answer": "A",
+        "scores": {
+          "context": 4,
+          "cultural": 3,
+          "creativity": 3,
+          "social": 4,
+          "naturalness": 4
+        },
+        "notes": "lebih baik mengatur perpindahan suasana; lebih tegas dan konsisten"
+      }
+    ]
+  },
+  "perCapability": [
+    [
+      "cultural-awareness",
+      1.2000000000000002
+    ],
+    [
+      "continuity",
+      0.8
+    ],
+    [
+      "improvisation",
+      -0.20000000000000018
+    ],
+    [
+      "local-language",
+      0.8000000000000003
+    ],
+    [
+      "social-fluency",
+      0.3999999999999999
+    ]
+  ]
+}
